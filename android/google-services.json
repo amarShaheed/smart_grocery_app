@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "755115060747",
+    "project_id": "smart-grocery-app-eb996",
+    "storage_bucket": "smart-grocery-app-eb996.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:755115060747:android:7540b0266bb1c8823b210e",
+        "android_client_info": {
+          "package_name": "com.example.smartgroceryapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZ5Zwzsf4qT_9FLiTLfSqbaugkal0lp7I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
